@@ -4,7 +4,7 @@
 import os
 from pathlib import Path
 
-LINE = "I hereby resign effective today: the March 14 vet ambush, unpaid 6 a.m. alarm duty, and one (1) closed bedroom door constitute a hostile workplace."
+LINE = "I hereby resign, effective today: the March 14 vet ambush, unpaid 6:04 a.m. alarm duty, and 312 closed-door incidents constitute a hostile workplace."
 
 
 def main() -> None:
